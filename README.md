@@ -133,4 +133,3 @@ Both receiver sketches stop the motors if no command has arrived for 500 ms (`FA
 3. Flame sensor and buzzer added.
 
 Measurements for range and response time are in the course review, `docs/babybot_review.pdf`; the figures are not re-verified here.
-
