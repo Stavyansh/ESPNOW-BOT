@@ -26,7 +26,6 @@ A small wireless rover built from two ESP32 boards. A transmitter ESP32 reads `W
 | `babybot_now_rx/` | Receiver sketch, PWM speed control via L298N ENA/ENB |
 | `babybot_now_rx_flame/` | Receiver sketch with flame sensor and buzzer, no PWM |
 | `babybot_serial_ip/` | Wired prototype: serial WASD control, no radio |
-| `docs/babybot_review.pdf` | Course project review slides |
 
 ## Hardware
 
@@ -132,4 +131,3 @@ Both receiver sketches stop the motors if no command has arrived for 500 ms (`FA
 2. ESP-NOW link between two ESP32 boards.
 3. Flame sensor and buzzer added.
 
-Measurements for range and response time are in the course review, `docs/babybot_review.pdf`; the figures are not re-verified here.
