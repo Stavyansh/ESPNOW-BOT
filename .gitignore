@@ -1,0 +1,17 @@
+# Arduino / arduino-cli build output
+build/
+*.elf
+*.bin
+*.map
+*.hex
+*.eep
+
+# PlatformIO
+.pio/
+.pioenvs/
+.piolibdeps/
+.vscode/
+
+# Editor / OS
+.DS_Store
+*.swp
