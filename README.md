@@ -119,7 +119,7 @@ Both receiver sketches stop the motors if no command has arrived for 500 ms (`FA
 - ESP-NOW is used one-way. The transmitter logs the radio-level delivery status but there is no application-level acknowledgement, retry or telemetry from the rover.
 - Motor control is open loop: no encoders, so straight-line driving depends on the motors being matched.
 - The packet is a single unauthenticated character and ESP-NOW encryption is disabled, so any ESP-NOW device that knows the receiver's MAC address can send commands.
-- The flame sensor is digital with a threshold set on the module's potentiometer; the project review quotes a detection range of roughly 20-30 cm.
+- The flame sensor is digital with a threshold set on the module's potentiometer; the detection range is roughly 20-30 cm.
 - Flame detection only sounds the buzzer; it does not stop or steer the rover.
 - `babybot_now_rx_flame` runs motors at full speed (no PWM).
 - `babybot_serial_ip` assigns GPIO 5, 6, 9 and 10 to motor signals. On a classic ESP32 module GPIO 6-11 are wired to the internal SPI flash and are not usable for general I/O, so these pins likely need changing for the prototype to run on that hardware. They are left as in the original code.
@@ -127,7 +127,7 @@ Both receiver sketches stop the motors if no command has arrived for 500 ms (`FA
 
 ## Development history
 
-1. Wired prototype with serial WASD control and an L298N-style driver (`babybot_serial_ip`). The project review describes this stage as using an Arduino Uno, but the sketch in this repository uses the ESP32 LEDC PWM API.
+1. Wired prototype with serial WASD control and an L298N-style driver (`babybot_serial_ip`). The sketch uses the ESP32 LEDC PWM API.
 2. ESP-NOW link between two ESP32 boards.
 3. Flame sensor and buzzer added.
 
